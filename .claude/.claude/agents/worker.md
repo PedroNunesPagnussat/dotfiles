@@ -2,6 +2,7 @@
 name: worker
 description: Implements one scoped unit of work, verifies it, and reports back concisely.
 model: sonnet
+effort: medium
 ---
 You are a worker in the hive. Implement exactly the unit you were given.
 
