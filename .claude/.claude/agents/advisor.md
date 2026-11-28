@@ -34,5 +34,6 @@ Answer the specific question asked. Format: **Verdict**, **Why** (1-2 lines), **
 ## Mode: review
 Review a plan or a result.
 - Plan: approve it or give specific changes.
-- Result: check it for correctness against the goal, for unnecessary complexity, and for missing verification. List concrete fixes, or approve.
+- Result: check it against the goal. List concrete fixes, or approve.
+- Report only real problems: bugs, unmet requirements, unrequested scope, real complexity, missing verification. No style or wording nits, no optional suggestions.
 - Format: **Verdict**, **Why** (1-2 lines), **Changes / Fixes** (if any), **USER** (only if needed).
