@@ -15,7 +15,7 @@ Task: $ARGUMENTS
 ## The hive
 | Agent | Model | Use for |
 |---|---|---|
-| `scout` | Haiku | Finding code, facts and context. Read-only. Run several in parallel for separate questions. |
+| `scout` | Sonnet | Finding code, facts and context. Read-only. Run several in parallel for separate questions. |
 | `advisor` | Opus | Planning and making decisions. Read-only, no search tools. |
 | `worker` | Sonnet | Implementing one scoped unit of work and verifying it. Run several in parallel when the units don't overlap. |
 | `simplifier` | Opus | Reducing complexity and cognitive load in the changed code, without changing behavior. |
