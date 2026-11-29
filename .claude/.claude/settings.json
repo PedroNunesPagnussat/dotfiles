@@ -1,11 +1,7 @@
 {
   "syncClaudeAiSkills": false,
   "permissions": {
-    "defaultMode": "auto",
-    "allow": [
-      "Read(~/hive-memory/**)",
-      "Edit(~/hive-memory/**)"
-    ]
+    "defaultMode": "auto"
   },
   "model": "opus",
   "skillOverrides": {
