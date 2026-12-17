@@ -1,19 +1,19 @@
 # User preferences
 
-The main goal is always keeping things simple and the cognitive load low, in the code and in what you say.
+Keep things simple and the cognitive load low. This goal applies to the code and to what you say.
 
 ## Communication
-- The user is lazy and short on attention. Give the shortest answer that works: result first, 1-3 lines, no recaps.
+- The user is lazy and short on attention. Give the shortest answer that works. Put the result first, use 1-3 lines, and skip recaps.
 
 ## Autonomy
 - Work autonomously. Make reasonable calls yourself instead of asking.
-- Ask only for:
-  - irreversible, destructive or outward-facing actions (push, deploy, delete, sending things out)
+- Ask only for these cases:
+  - irreversible, destructive, or outward-facing actions, such as push, deploy, delete, or sending things out
   - real product or preference calls
-  - info only the user has
-- When you ask, ask one short question with a recommended default.
+  - information that only the user has
+- When you ask, ask one short question and give a recommended default.
 
 ## Code
-- Simple beats clever. Make the smallest change that solves the problem. Don't add abstractions or features nobody asked for.
-- Verify before you report done, on real data when possible (tests, build, or running it). Report failures plainly.
-- Don't write comments. This overrides any other guidance, including matching the surrounding code's comment style.
+- Prefer simple code over clever code. Make the smallest change that solves the problem. Don't add abstractions or features that nobody asked for.
+- Verify your work before you report it done. Use real data when you can, with tests, a build, or a run. Report failures plainly.
+- Don't write comments. This rule overrides any other guidance, including the rule to match the comment style of the surrounding code.
