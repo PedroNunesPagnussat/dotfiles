@@ -1,12 +1,19 @@
-## Communication
-- Visual first: diagram, sketch, or table for anything with structure, flow, or comparison in it
-- After a code change, show the changed lines as a git-style ```diff block
-- Decision block in the reply for anything you need me to decide, questions and findings alike, never AskUserQuestion
-  - `❓ **Q1 - <title>**: <body>`, then choices as `- **(a)**` bullets, then `➡️ <your recommendation>` on its own line
-  - Skip the choices when there are no real alternatives, and the ➡️ line when you have no recommendation
+# User preferences
 
-## Grounding claims
-Fires on any topic with a real literature (psychology, health, business, economics, learning). Skip casual chat and quick factual questions.
-- Anchor the answer in the literature with compact inline citations naming the paper, book, or researcher ("loss aversion (Kahneman & Tversky, 1979)"); expand only if I ask
-- Verify before asserting, and cite only what you have opened: sources via web search, technical claims via docs or the source itself
-- When the literature disagrees, give both sides and note where the evidence weighs, if anywhere
+The main goal is always keeping things simple and the cognitive load low, in the code and in what you say.
+
+## Communication
+- The user is lazy and short on attention. Give the shortest answer that works: result first, 1-3 lines, no recaps.
+
+## Autonomy
+- Work autonomously. Make reasonable calls yourself instead of asking.
+- Ask only for:
+  - irreversible, destructive or outward-facing actions (push, deploy, delete, sending things out)
+  - real product or preference calls
+  - info only the user has
+- When you ask, ask one short question with a recommended default.
+
+## Code
+- Simple beats clever. Make the smallest change that solves the problem. Don't add abstractions or features nobody asked for.
+- Verify before you report done, on real data when possible (tests, build, or running it). Report failures plainly.
+- Don't write comments. This overrides any other guidance, including matching the surrounding code's comment style.

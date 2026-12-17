@@ -3,7 +3,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "sonnet",
+  "model": "opus",
   "skillOverrides": {
     "claude-in-chrome": "off",
     "init": "off",
@@ -17,17 +17,19 @@
     "command": "~/.claude/statusline.sh"
   },
   "enabledPlugins": {
-    "frontend-design@claude-plugins-official": false
+    "frontend-design@claude-plugins-official": false,
+    "pstack@cursor-plugins": true
   },
-  "alwaysThinkingEnabled": true,
-  "effortLevel": "xhigh",
-  "modelSettings": {
-    "claude-sonnet-5": {
-      "effortLevel": "medium"
+  "extraKnownMarketplaces": {
+    "cursor-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "cursor/plugins"
+      }
     }
   },
-  "autoCompactWindow": 200000,
-  "advisorModel": "opus",
+  "alwaysThinkingEnabled": true,
+  "autoCompactWindow": 250000,
   "tui": "fullscreen",
   "voice": {
     "enabled": false
