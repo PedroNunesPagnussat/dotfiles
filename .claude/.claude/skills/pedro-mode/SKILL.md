@@ -23,7 +23,12 @@ First read the newest `~/.claude/plugins/cache/cursor-plugins/pstack/*/skills/po
 
 ## Building
 
+Goal: less complexity and less for a reader to hold in mind. Write the plainest code that solves the problem. Make interfaces somewhat general-purpose: simple enough to serve more than one caller, but implement only what today's need requires.
+
 - Fewer moving parts wins. Merge overlapping pieces and cut ones that don't earn their place.
+- Prefer deep modules. Each owns its state and hides a lot of work behind one narrow interface, so it can be tested alone.
+- Fail fast. Raise on an impossible state where you detect it. Put `try/except` only where the handler recovers, retries, or adds context and re-raises.
+- Treat existing code, including your own, as a draft. Rewrite it when it stops fitting.
 - For a large design the user didn't spell out, show a short sketch first and build only after the user agrees.
 - Ground design claims in a source, data, or a test. Prefer a mechanism that works every time over a best-effort one.
 
