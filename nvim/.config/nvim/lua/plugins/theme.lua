@@ -1,1 +1,1 @@
-/home/pedro/.config/omarchy/current/theme/neovim.lua
+/home/pedro/.local/state/omarchy/current/theme/neovim.lua
