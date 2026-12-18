@@ -17,16 +17,7 @@
     "command": "~/.claude/statusline.sh"
   },
   "enabledPlugins": {
-    "frontend-design@claude-plugins-official": false,
-    "pstack@cursor-plugins": true
-  },
-  "extraKnownMarketplaces": {
-    "cursor-plugins": {
-      "source": {
-        "source": "github",
-        "repo": "cursor/plugins"
-      }
-    }
+    "frontend-design@claude-plugins-official": false
   },
   "alwaysThinkingEnabled": true,
   "autoCompactWindow": 250000,
