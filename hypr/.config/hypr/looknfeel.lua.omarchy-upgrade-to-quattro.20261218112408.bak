@@ -1,0 +1,21 @@
+hl.config({
+  general = {
+    gaps_in = 0,
+    gaps_out = 0,
+    border_size = 1,
+  },
+  decoration = {
+    rounding = 10,
+  },
+  animations = {
+    enabled = true,
+  },
+})
+
+hl.curve("smooth", { type = "bezier", points = { { 0.05, 0.9 }, { 0.1, 1.0 } } })
+hl.animation({ leaf = "windows", enabled = true, speed = 5, bezier = "smooth", style = "slide" })
+hl.animation({ leaf = "windowsIn", enabled = true, speed = 5, bezier = "smooth", style = "slide" })
+hl.animation({ leaf = "windowsOut", enabled = true, speed = 5, bezier = "smooth", style = "slide" })
+hl.animation({ leaf = "border", enabled = true, speed = 5, bezier = "smooth" })
+hl.animation({ leaf = "fade", enabled = true, speed = 5, bezier = "smooth" })
+hl.animation({ leaf = "workspaces", enabled = true, speed = 5, bezier = "smooth", style = "slide" })
